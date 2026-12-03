@@ -126,16 +126,8 @@ forge script script/Deploy.s.sol --rpc-url sepolia --broadcast --verify
 python agent/agent.py               # RPC_URL in .env points at Sepolia
 ```
 
-**Deployed (Sepolia):**
 
-| Contract | Address |
-|---|---|
-| PlayToken | `TODO` |
-| AgentGuard | `TODO` |
-
-Example transactions: normal payment `TODO` · blocked attempt (simulated, so no tx; see the
-`/hijack` output) · queued request `TODO` · owner approval `TODO`
-
+This project was demonstrated on a local Anvil chain (allowed by the handout). The forge script command above deploys the same contracts to Sepolia.
 ## 6. Design decisions
 
 **Rules on-chain, not in the prompt.** Prompt rules can be overridden by text the agent reads.
